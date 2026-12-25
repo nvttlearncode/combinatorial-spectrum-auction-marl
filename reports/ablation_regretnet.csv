@@ -1,0 +1,4 @@
+regime,rho_init,lambda_init,revenue_mean,revenue_ci95,efficiency_pct_mean,efficiency_pct_ci95,ex_post_regret_mean,ex_post_regret_ci95,max_ir_violation
+low_penalty,0.15,0.1,12.932805,1.03497,96.899,5.302,0.570412,0.305192,9.5e-07
+medium_penalty,3.0,2.0,11.503294,0.651779,95.5538,0.5218,0.532317,0.361281,0.0
+high_penalty,12.0,8.0,10.875051,1.162749,94.7758,1.8686,0.441608,0.329811,0.0

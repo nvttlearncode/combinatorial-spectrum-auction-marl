@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "combinatorial-spectrum-auction-marl"
+version = "1.0.0"
+description = "Combinatorial Spectrum Auctions & Differentiable Mechanism Design with Strategic MARL Bidders"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

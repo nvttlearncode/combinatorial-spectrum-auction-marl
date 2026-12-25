@@ -1,0 +1,10 @@
+scenario,mechanism,mean_shill_gain,shill_gain_ci95,attack_success_rate_pct,success_rate_ci95,mean_payment_drop,payment_drop_ci95
+local_global_synergy,vcg,1.74253,0.218751,84.0,4.5339,0.779343,0.274849
+local_global_synergy,core_selecting,0.0,0.0,0.0,0.0,0.0,0.0
+local_global_synergy,cca,0.0,0.0,0.0,0.0,0.0,0.0
+symmetric_complementary,vcg,3.685188,0.134664,100.0,0.0,3.685188,0.134664
+symmetric_complementary,core_selecting,0.0,0.0,0.0,0.0,0.0,0.0
+symmetric_complementary,cca,0.022981,0.027796,4.0,3.4628,0.0,0.0
+asymmetric_budget_constrained,vcg,2.041214,0.260083,96.6667,5.0691,2.041214,0.260083
+asymmetric_budget_constrained,core_selecting,0.0,0.0,0.0,0.0,0.0,0.0
+asymmetric_budget_constrained,cca,0.02851,0.048416,4.0,5.3964,0.028204,0.048315
